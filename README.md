@@ -22,9 +22,9 @@ SuperMedicalDoctor is a household doctor assistant that lives in a Telegram grou
 - Keeps each person's data theirs: a private chat carries only that person's files, and the group never hears one person's data unless they raised it there.
 - Offers instead of acting: a new appointment for the person's calendar, a reminder here or in the calendar. Anything that leaves the chat waits for that person's Aprobar.
 - Writes a diet-relevant export for a meal planner: allergies, intolerances, diet rules, the medicines taken and fasting windows, nothing else.
-- Puts 👀 on your message the moment it arrives, in every chat, even while it waits for its turn or for the AI to have capacity again, so a long answer never looks ignored.
+- Marks your message with an eyes reaction as soon as it arrives, even while the bot waits for its turn or for AI capacity.
 - One answer per burst of messages, edits taken into account, every voice note heard, Sí/No and option buttons, forum topics followed.
-- In a group built around the bot, `answer_scope: all` lets people talk to it without a mention: it takes in what they say, shows it read with a reaction, answers in words when something is asked, and leaves the messages marked read (👀) when people talk among themselves. No message is left without a sign it was read.
+- With `answer_scope: all`, people in a group can talk to the bot without mentioning it. It answers questions and marks messages between other people as read with an eyes reaction.
 - `/citas`, `/medicacion`, `/suplementos`, `/recordatorios` and `/deshacer` work without any AI.
 - English and Spanish ship; the assistant reads the shared assistant principles first.
 
@@ -49,6 +49,19 @@ docker run -d --name supermedicaldoctor -e TELEGRAM_BOT_TOKEN -e SMD_GIT_TOKEN -
 ## Related projects
 
 [SuperCycleTracker](https://github.com/GeiserX/SuperCycleTracker) and [SuperMealPlanner](https://github.com/GeiserX/SuperMealPlanner) live in the same household chats and share the same chat machinery.
+
+## Support this project
+
+**Disclosure.** The links below are affiliate links. The maintainer may earn a commission if you sign up or buy through them, at no extra cost to you.
+
+- [20% off your first Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
+- [$20 in starter credit on Railway](https://railway.com?referralCode=QfZlHJ).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard for passive-income apps. Earnings depend on your country, internet provider, and hardware. Its referral links also support the project.
+
+See the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+
+A GitHub star helps others find the project. You can also support it through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser), or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
